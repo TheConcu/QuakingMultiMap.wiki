@@ -2,7 +2,7 @@ This map is set in a dark fortress that has been upgraded with advanced technolo
 
 __Wads In Use__
 ---------------------------------------
-![WadsInUseScreenshot]()
+![WadsInUseScreenshot](https://github.com/TheConcu/QuakingMultiMap/blob/main/wiki_images/WadsInUseScreenshot.png)
 * chicosruin_Q1 - https://www.quaddicted.com/files/wads/
 * freedoom - https://www.quaketastic.com/?dir=files/texture_wads
 * skies - https://www.quaketastic.com/?dir=files/texture_wads
