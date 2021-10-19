@@ -1,4 +1,5 @@
-# After the first play test of my map, I saw that were things I needed to add which was weapons and other pickups. I as well as changed some of the colors of the greybox to make a note of how different the wads should be for each brush.
+# After the first play test of my map, I saw that were things I needed to add which was weapons and other pickups. 
+I as well as changed some of the colors of the greybox to make a note of how different the wads should be for each brush. Then I added some nice fortress like structures to the top to better push the fortress theme with the ceiling of this map will be a skybox.
 
 ![Greyboxbefore](https://github.com/TheConcu/QuakingMultiMap/blob/main/wiki_images/newgreyboxoverviewbefore.png)
 ![Greyboxafter](https://github.com/TheConcu/QuakingMultiMap/blob/main/wiki_images/newgreyboxoverviewafter.png)
