@@ -19,3 +19,7 @@ Check out my design steps:
 * [Texturing](https://github.com/TheConcu/QuakingMultiMap/wiki/8.-Texturing)
 
 * [Lighting](https://github.com/TheConcu/QuakingMultiMap/wiki/9.-Lighting)
+
+* [Playtest 3](https://github.com/TheConcu/QuakingMultiMap/wiki/10.-Playtest-3)
+
+*[Final Map Walkthrough](https://github.com/TheConcu/QuakingMultiMap/wiki/11.-Final-Map-Walkthrough)
