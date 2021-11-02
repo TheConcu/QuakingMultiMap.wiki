@@ -22,4 +22,4 @@ Check out my design steps:
 
 * [Playtest 3](https://github.com/TheConcu/QuakingMultiMap/wiki/10.-Playtest-3)
 
-*[Final Map Walkthrough](https://github.com/TheConcu/QuakingMultiMap/wiki/11.-Final-Map-Walkthrough)
+* [Final Map Walkthrough](https://github.com/TheConcu/QuakingMultiMap/wiki/11.-Final-Map-Walkthrough)
